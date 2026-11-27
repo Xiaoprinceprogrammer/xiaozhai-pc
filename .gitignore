@@ -1,0 +1,9 @@
+﻿_internal/
+*.exe
+*.zip
+config.yaml
+logs/
+memory/
+*.db
+__pycache__/
+*.pyc
